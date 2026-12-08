@@ -1,0 +1,1038 @@
+<!DOCTYPE html>
+<html lang="es-AR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NUMEROS CLAROS | Consultoría de Gestión Empresarial - Ushuaia</title>
+    <meta name="description" content="Consultoría de Gestión Empresarial en Ushuaia, Tierra del Fuego. Análisis de rentabilidad real, estructura de precios, recuperación de clientes inactivos y control de gestión.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="./assets/style.css">
+</head>
+<body class="antialiased selection:bg-brand-lime/30 selection:text-brand-ink">
+
+    <!-- Barra discreta de progreso de lectura -->
+    <div id="scrollProgress"></div>
+
+    <!-- ==========================================
+         1. NAVBAR MINIMALISTA Y FIJO
+    =========================================== -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-slate-200/80 transition-all duration-300">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-20">
+                
+                <!-- Logo SVG fiel a la identidad visual del flyer -->
+                <a href="#" class="flex items-center gap-3.5 group focus:outline-none">
+                    <div class="w-11 h-11 flex-shrink-0">
+                        <svg viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <!-- Arco envolvente verde corporativo -->
+                            <path d="M98 62C88 82 62 92 38 86C16 80 6 60 14 40C22 20 48 10 74 16C84 18 92 23 98 29" stroke="#0D5C26" stroke-width="8" stroke-linecap="round"/>
+                            <!-- Barras ascendentes -->
+                            <rect x="34" y="54" width="12" height="22" rx="2" fill="#78C234"/>
+                            <rect x="52" y="42" width="12" height="34" rx="2" fill="#0D5C26"/>
+                            <rect x="70" y="28" width="12" height="48" rx="2" fill="#0F172A"/>
+                            <!-- Flecha de crecimiento -->
+                            <path d="M26 76C48 74 72 62 96 42" stroke="#0D5C26" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M84 40L99 39L96 54" fill="#0D5C26"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-lg sm:text-xl tracking-tight leading-none text-brand-ink">
+                            NUMEROS <span class="text-brand-dark">CLAROS</span>
+                        </span>
+                        <span class="text-[10px] sm:text-[11px] font-semibold tracking-[0.18em] text-slate-500 uppercase mt-1">
+                            Consultoría de Gestión
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Enlaces de navegación limpios (Desktop) -->
+                <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-600">
+                    <a href="#enfoque" class="hover:text-brand-dark transition-colors">Recuperación y Rentabilidad</a>
+                    <a href="#servicios" class="hover:text-brand-dark transition-colors">Servicios</a>
+                    <a href="#casos-reales" class="hover:text-brand-dark transition-colors">Casos Reales</a>
+                    <a href="#sobre-mi" class="hover:text-brand-dark transition-colors">Claudio Godoy</a>
+                </nav>
+
+                <!-- Botón Principal WhatsApp Header -->
+                <div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría realizar una consulta sobre gestión y rentabilidad para mi empresa."
+                       class="wa-link inline-flex items-center gap-2.5 bg-brand-dark hover:bg-brand-darker text-white font-semibold text-xs sm:text-sm px-4 py-2.5 sm:px-5 sm:py-3 rounded-xl transition-all shadow-sm hover:shadow">
+                        <svg class="w-4 h-4 fill-current text-brand-limeLight flex-shrink-0" viewBox="0 0 24 24">
+                            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                        </svg>
+                        <span>Consultar por WhatsApp</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- ==========================================
+         2. HERO SECTION DE ALTO IMPACTO EJECUTIVO
+    =========================================== -->
+    <section class="pt-32 pb-20 lg:pt-40 lg:pb-28 bg-gradient-to-b from-brand-slateBg to-white border-b border-slate-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-12 gap-12 lg:gap-12 items-center">
+                
+                <!-- Columna Izquierda: Mensaje Central -->
+                <div class="lg:col-span-7">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-brand-dark/5 border border-brand-dark/15 text-brand-dark font-semibold text-xs sm:text-sm mb-6">
+                        <i data-lucide="map-pin" class="w-4 h-4 text-brand-dark"></i>
+                        <span>Consultoría de Gestión Empresarial · Ushuaia, Tierra del Fuego</span>
+                    </div>
+
+                    <h1 class="font-heading font-extrabold text-3xl sm:text-5xl lg:text-[3.2rem] text-brand-ink tracking-tight leading-[1.14] mb-6">
+                        Tu producto más vendido <span class="accent-underline text-brand-dark">no siempre es el más rentable.</span>
+                    </h1>
+
+                    <p class="text-base sm:text-lg text-brand-body leading-relaxed mb-8 max-w-2xl">
+                        Ayudo a comercios, negocios gastronómicos y pymes a entender cuánto ganan por producto, sucursal y canal de venta, y a decidir qué precios, costos y procesos ajustar. <strong>Atención presencial en Ushuaia y online en toda Argentina.</strong>
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                        <a href="#" data-wa-message="Hola Claudio, me gustaría contarte qué quiero revisar de mi negocio y coordinar una primera charla."
+                           class="wa-link inline-flex items-center justify-center gap-3 bg-brand-dark hover:bg-brand-darker text-white font-heading font-bold text-base px-7 py-4 rounded-xl shadow-md hover:shadow-lg transition-all">
+                            <svg class="w-5 h-5 fill-current text-brand-limeLight" viewBox="0 0 24 24">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                            </svg>
+                            <span>Solicitar diagnóstico por WhatsApp</span>
+                        </a>
+                        <a href="#casos-reales" 
+                           class="inline-flex items-center justify-center gap-2 bg-white hover:bg-slate-50 text-brand-ink border border-slate-300 font-semibold text-base px-6 py-4 rounded-xl transition-colors">
+                            <span>Ver casos reales</span>
+                            <i data-lucide="arrow-down" class="w-4 h-4 text-slate-500"></i>
+                        </a>
+                    </div>
+
+                    <!-- Aclaración clara sobre qué ocurre al escribir -->
+                    <p class="mt-3.5 text-xs sm:text-sm text-slate-600 flex items-start sm:items-center gap-2">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-dark flex-shrink-0 mt-0.5 sm:mt-0"></i>
+                        <span>Contame qué querés revisar de tu negocio y coordinamos una primera charla. <strong class="font-semibold text-brand-ink">Sin compromiso inicial.</strong></span>
+                    </p>
+                </div>
+
+                <!-- Columna Derecha: Tarjeta Ejecutiva (Ecuación del Flyer + 4 Indicadores) -->
+                <div class="lg:col-span-5">
+                    <div class="bg-white rounded-2xl p-6 sm:p-8 shadow-executive border border-slate-200">
+                        <div class="flex items-center justify-between pb-4 mb-5 border-b border-slate-100">
+                            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Principio de Gestión</span>
+                            <span class="inline-flex items-center gap-1.5 text-xs font-semibold text-brand-dark bg-brand-lime/20 px-2.5 py-1 rounded-md">
+                                <span class="w-1.5 h-1.5 rounded-full bg-brand-dark"></span>
+                                Diagnóstico Objetivo
+                            </span>
+                        </div>
+
+                        <!-- Ecuación: Más ventas ≠ Más ganancias -->
+                        <div class="bg-brand-slateBg rounded-xl p-4 sm:p-5 border border-slate-200/80 mb-6">
+                            <div class="flex items-center justify-between gap-2">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-white border border-slate-200 flex items-center justify-center text-brand-dark">
+                                        <i data-lucide="shopping-cart" class="w-5 h-5"></i>
+                                    </div>
+                                    <div class="leading-tight">
+                                        <span class="block font-heading font-bold text-sm sm:text-base text-brand-ink">Más ventas</span>
+                                        <span class="block text-xs text-slate-500">Facturación bruta</span>
+                                    </div>
+                                </div>
+
+                                <div class="w-9 h-9 rounded-full bg-brand-dark text-white flex items-center justify-center font-heading font-extrabold text-lg flex-shrink-0">
+                                    ≠
+                                </div>
+
+                                <div class="flex items-center gap-3">
+                                    <div class="w-10 h-10 rounded-lg bg-brand-lime/25 border border-brand-lime/40 flex items-center justify-center text-brand-dark">
+                                        <i data-lucide="wallet" class="w-5 h-5"></i>
+                                    </div>
+                                    <div class="leading-tight">
+                                        <span class="block font-heading font-bold text-sm sm:text-base text-brand-ink">Más ganancias</span>
+                                        <span class="block text-xs text-slate-500">Utilidad neta</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 Indicadores clave del flyer -->
+                        <div class="mb-6">
+                            <p class="text-xs font-bold uppercase tracking-wider text-slate-500 mb-3">
+                                ¿Qué analizamos en tu operación?
+                            </p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-lime flex-shrink-0"></i>
+                                    <span class="text-xs sm:text-sm font-medium text-brand-ink">Margen por producto</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-lime flex-shrink-0"></i>
+                                    <span class="text-xs sm:text-sm font-medium text-brand-ink">Volumen de ventas</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-lime flex-shrink-0"></i>
+                                    <span class="text-xs sm:text-sm font-medium text-brand-ink">Costos y comisiones</span>
+                                </div>
+                                <div class="flex items-center gap-2.5 p-2.5 rounded-lg bg-slate-50 border border-slate-100">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4 text-brand-lime flex-shrink-0"></i>
+                                    <span class="text-xs sm:text-sm font-medium text-brand-ink">Contribución neta</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Nota de impacto sobre cartera inactiva -->
+                        <div class="bg-brand-dark text-white rounded-xl p-4 flex items-start gap-3">
+                            <i data-lucide="users" class="w-5 h-5 text-brand-limeLight flex-shrink-0 mt-0.5"></i>
+                            <p class="text-xs sm:text-sm leading-relaxed text-slate-100">
+                                <strong class="text-brand-limeLight">Prioridad comercial:</strong> Reactivar clientes que ya conocen tu empresa genera liquidez más rápida y a menor costo que captar clientes desde cero.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         3. SECCIÓN: DOS PILARES DE CRECIMIENTO SOSTENIBLE
+    =========================================== -->
+    <section id="enfoque" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-dark mb-3">
+                    Propuesta de Valor Central
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-ink leading-tight mb-4">
+                    Dos pilares para consolidar la rentabilidad de tu empresa
+                </h2>
+                <p class="text-base sm:text-lg text-brand-body">
+                    Combinamos el ordenamiento financiero interno con una estrategia comercial enfocada en rentabilizar la base de clientes que ya construiste.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                
+                <!-- Pilar 1: Análisis de Rentabilidad Real -->
+                <div class="reveal bg-brand-slateBg rounded-2xl p-8 sm:p-10 border border-slate-200 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-brand-dark text-white flex items-center justify-center">
+                                <i data-lucide="bar-chart-3" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-dark bg-brand-dark/10 px-3 py-1 rounded-md">
+                                Pilar 01
+                            </span>
+                        </div>
+                        
+                        <h3 class="font-heading font-extrabold text-2xl text-brand-ink mb-2">
+                            Análisis de Rentabilidad Real
+                        </h3>
+                        <p class="text-sm font-semibold text-brand-dark mb-4">
+                            Conocé tus números con precisión
+                        </p>
+                        <p class="text-brand-body text-base leading-relaxed mb-6">
+                            Auditamos la estructura real de márgenes, comisiones de medios de pago, impuestos y costos operativos de cada línea de producto o servicio. El objetivo es detectar qué artículos sostienen realmente la utilidad de tu negocio y cuáles están erosionando tu caja sin que se note en la facturación diaria.
+                        </p>
+                    </div>
+
+                    <div class="pt-5 border-t border-slate-200">
+                        <a href="#" data-wa-message="Hola Números Claros, me interesa profundizar sobre el Análisis de Rentabilidad Real para mi empresa."
+                           class="wa-link inline-flex items-center gap-2 text-sm font-heading font-bold text-brand-dark hover:text-brand-darker transition-colors">
+                            <span>Consultar sobre rentabilidad y márgenes</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Pilar 2: Recuperación de Clientes Inactivos -->
+                <div class="reveal bg-brand-slateBg rounded-2xl p-8 sm:p-10 border border-slate-200 flex flex-col justify-between" style="transition-delay: 100ms;">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-12 h-12 rounded-xl bg-brand-lime text-brand-darker flex items-center justify-center">
+                                <i data-lucide="user-check" class="w-6 h-6"></i>
+                            </div>
+                            <span class="text-xs font-bold uppercase tracking-wider text-brand-darker bg-brand-lime/25 px-3 py-1 rounded-md">
+                                Pilar 02
+                            </span>
+                        </div>
+                        
+                        <h3 class="font-heading font-extrabold text-2xl text-brand-ink mb-2">
+                            Recuperación de Clientes Inactivos
+                        </h3>
+                        <p class="text-sm font-semibold text-brand-dark mb-4">
+                            Rentabilizá tu cartera actual
+                        </p>
+                        <p class="text-brand-body text-base leading-relaxed mb-6">
+                            Captar un cliente nuevo exige tiempo, pauta publicitaria y esfuerzo comercial. Antes de salir a buscar nuevos mercados, analizamos tu historial de ventas para identificar clientes habituales que dejaron de comprar e implementamos protocolos ordenados de seguimiento y reactivación comercial.
+                        </p>
+                    </div>
+
+                    <div class="pt-5 border-t border-slate-200">
+                        <a href="#" data-wa-message="Hola Números Claros, quisiera información sobre cómo recuperar clientes inactivos en mi negocio."
+                           class="wa-link inline-flex items-center gap-2 text-sm font-heading font-bold text-brand-dark hover:text-brand-darker transition-colors">
+                            <span>Consultar sobre recuperación de cartera</span>
+                            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4. SECCIÓN: SERVICIOS DE CONSULTORÍA DE GESTIÓN (6 ÁREAS)
+    =========================================== -->
+    <section id="servicios" class="py-20 lg:py-28 bg-brand-slateBg border-y border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-dark mb-3">
+                    Áreas de Intervención
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-ink leading-tight mb-4">
+                    Servicios de Consultoría de Gestión
+                </h2>
+                <p class="text-base sm:text-lg text-brand-body">
+                    Soluciones ejecutivas adaptadas a la realidad operativa y financiera de cada comercio o PyME. Seleccioná el área que necesitás priorizar para iniciar una consulta directa.
+                </p>
+            </div>
+
+            <!-- Grilla limpia de 3x2 tarjetas blancas -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                
+                <!-- Servicio 1 -->
+                <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 border-t-4 border-t-brand-dark hover:shadow-card-hover transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-dark/10 text-brand-dark flex items-center justify-center mb-5">
+                            <i data-lucide="pie-chart" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-ink mb-3">
+                            Diagnóstico de Rentabilidad y Márgenes
+                        </h3>
+                        <p class="text-sm text-brand-body leading-relaxed mb-6">
+                            Evaluación real por producto o servicio descontando impuestos, comisiones financieras y costos operativos asociados.
+                        </p>
+                    </div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría consultar por el servicio de Diagnóstico de Rentabilidad y Márgenes."
+                       class="wa-link inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors pt-4 border-t border-slate-100">
+                        <span>Consultar por este servicio</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 2 -->
+                <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 border-t-4 border-t-brand-lime hover:shadow-card-hover transition-all flex flex-col justify-between" style="transition-delay: 60ms;">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-lime/20 text-brand-dark flex items-center justify-center mb-5">
+                            <i data-lucide="user-plus" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-ink mb-3">
+                            Plan de Recuperación de Clientes
+                        </h3>
+                        <p class="text-sm text-brand-body leading-relaxed mb-6">
+                            Identificación de cuentas inactivas y diseño de protocolos comerciales para reactivar compras recurrentes sobre tu base actual.
+                        </p>
+                    </div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría consultar por el Plan de Recuperación de Clientes."
+                       class="wa-link inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors pt-4 border-t border-slate-100">
+                        <span>Consultar por este servicio</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 3 -->
+                <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 border-t-4 border-t-brand-dark hover:shadow-card-hover transition-all flex flex-col justify-between" style="transition-delay: 120ms;">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-dark/10 text-brand-dark flex items-center justify-center mb-5">
+                            <i data-lucide="tags" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-ink mb-3">
+                            Estructura de Precios y Costos
+                        </h3>
+                        <p class="text-sm text-brand-body leading-relaxed mb-6">
+                            Actualización estratégica de listas de precios y políticas comerciales para proteger el margen frente a variaciones de costos.
+                        </p>
+                    </div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría consultar por el servicio de Estructura de Precios y Costos."
+                       class="wa-link inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors pt-4 border-t border-slate-100">
+                        <span>Consultar por este servicio</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 4 -->
+                <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 border-t-4 border-t-brand-lime hover:shadow-card-hover transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-lime/20 text-brand-dark flex items-center justify-center mb-5">
+                            <i data-lucide="package" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-ink mb-3">
+                            Gestión de Stock y Capital de Trabajo
+                        </h3>
+                        <p class="text-sm text-brand-body leading-relaxed mb-6">
+                            Detección de mercadería inmovilizada y optimización del ciclo de compras para mejorar la rotación y liberar liquidez.
+                        </p>
+                    </div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría consultar por el servicio de Gestión de Stock y Capital de Trabajo."
+                       class="wa-link inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors pt-4 border-t border-slate-100">
+                        <span>Consultar por este servicio</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 5 -->
+                <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 border-t-4 border-t-brand-dark hover:shadow-card-hover transition-all flex flex-col justify-between" style="transition-delay: 60ms;">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-dark/10 text-brand-dark flex items-center justify-center mb-5">
+                            <i data-lucide="scale" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-ink mb-3">
+                            Flujo de Caja y Punto de Equilibrio
+                        </h3>
+                        <p class="text-sm text-brand-body leading-relaxed mb-6">
+                            Ordenamiento financiero mensual para proyectar ingresos y egresos, y conocer el nivel exacto de ventas necesario para generar utilidad.
+                        </p>
+                    </div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría consultar por el servicio de Flujo de Caja y Punto de Equilibrio."
+                       class="wa-link inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors pt-4 border-t border-slate-100">
+                        <span>Consultar por este servicio</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+                <!-- Servicio 6 -->
+                <div class="reveal bg-white rounded-2xl p-7 border border-slate-200 border-t-4 border-t-brand-lime hover:shadow-card-hover transition-all flex flex-col justify-between" style="transition-delay: 120ms;">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-brand-lime/20 text-brand-dark flex items-center justify-center mb-5">
+                            <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+                        </div>
+                        <h3 class="font-heading font-bold text-lg text-brand-ink mb-3">
+                            Tableros de Control y Procesos
+                        </h3>
+                        <p class="text-sm text-brand-body leading-relaxed mb-6">
+                            Implementación de indicadores simples y accionables (KPIs) para que la dirección tome decisiones basadas en datos objetivos.
+                        </p>
+                    </div>
+                    <a href="#" data-wa-message="Hola Números Claros, me gustaría consultar por el servicio de Tableros de Control y Procesos."
+                       class="wa-link inline-flex items-center gap-1.5 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors pt-4 border-t border-slate-100">
+                        <span>Consultar por este servicio</span>
+                        <span aria-hidden="true">→</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         4.5 SECCIÓN: CASOS REALES (CÓMO SE VE EN LA PRÁCTICA)
+    =========================================== -->
+    <section id="casos-reales" class="py-20 lg:py-28 bg-white border-b border-slate-200/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+            <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-dark mb-3">
+                    Aplicación Práctica
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-ink leading-tight mb-4">
+                    Casos reales: cómo se ve el trabajo en la práctica
+                </h2>
+                <p class="text-base sm:text-lg text-brand-body">
+                    Así transformamos los datos operativos de cada negocio en tableros claros para tomar decisiones concretas sobre precios, canales y rentabilidad.
+                </p>
+            </div>
+
+            <div class="space-y-12">
+
+                <!-- ==========================================
+                     CASO 1: GASTRONOMÍA
+                =========================================== -->
+                <div class="reveal bg-brand-slateBg rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-executive">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-slate-200">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-brand-dark text-white text-xs font-bold uppercase tracking-wider">
+                                <i data-lucide="utensils" class="w-3.5 h-3.5 text-brand-limeLight"></i>
+                                Caso 01 · Gastronomía
+                            </span>
+                            <span class="text-xs font-medium text-slate-500">Rotisería y Casa de Comidas</span>
+                        </div>
+                        <a href="#" data-wa-message="Hola Claudio, tengo un negocio gastronómico y me interesa revisar la rentabilidad por canal (mostrador vs. apps de delivery)."
+                           class="wa-link inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-brand-dark hover:text-brand-darker transition-colors">
+                            <span>Tengo un caso similar, consultar</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-brand-ink mb-8">
+                        «¿A qué precio vender en PedidosYa para recibir el mismo neto que en mostrador?»
+                    </h3>
+
+                    <div class="grid lg:grid-cols-12 gap-8 items-start">
+                        <!-- Narrativa en 3 pasos -->
+                        <div class="lg:col-span-5 space-y-5">
+                            <div class="bg-white rounded-xl p-5 border border-slate-200/90">
+                                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-700 mb-1.5">
+                                    <i data-lucide="alert-circle" class="w-4 h-4"></i>
+                                    <span>1. El problema</span>
+                                </div>
+                                <p class="text-sm text-brand-body leading-relaxed">
+                                    El local vendía un alto volumen por aplicaciones de delivery aplicando apenas un 10% de recargo sobre el precio de mostrador. A fin de mes, la facturación subía pero faltaba efectivo para reponer mercadería.
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-xl p-5 border border-slate-200/90">
+                                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-dark mb-1.5">
+                                    <i data-lucide="search" class="w-4 h-4"></i>
+                                    <span>2. Qué analizamos</span>
+                                </div>
+                                <p class="text-sm text-brand-body leading-relaxed">
+                                    Desglosamos plato por plato el costo real de receta, el packaging descartable exclusivo para envíos, la comisión de la plataforma, retenciones impositivas y el impacto de las promociones compartidas.
+                                </p>
+                            </div>
+
+                            <div class="bg-brand-dark text-white rounded-xl p-5">
+                                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-limeLight mb-1.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                    <span>3. Decisión tomada</span>
+                                </div>
+                                <p class="text-sm text-slate-100 leading-relaxed">
+                                    Se redefinieron los precios diferenciados por canal (+32% en app sobre mostrador), se armaron combos específicos de mayor margen para delivery y se recuperó <strong>+$1.850 por cada pedido</strong> sin perder volumen de ventas.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mockup de Tablero Anonimizado (Gastronomía) -->
+                        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                            <!-- Barra superior estilo ventana de reporte -->
+                            <div class="bg-slate-900 text-white px-5 py-3.5 flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                    <span class="ml-2 text-xs font-semibold tracking-wide text-slate-300">
+                                        Tablero de Rentabilidad por Canal · Datos Anonimizados
+                                    </span>
+                                </div>
+                                <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white/10 text-brand-limeLight">
+                                    Producto Estrella: Combo Burger Especial
+                                </span>
+                            </div>
+
+                            <div class="p-5 sm:p-6">
+                                <!-- Tabla comparativa -->
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                        <thead>
+                                            <tr class="border-b border-slate-200 text-slate-500">
+                                                <th class="py-2.5 pr-3 font-semibold">Concepto</th>
+                                                <th class="py-2.5 px-3 font-semibold text-right">Mostrador</th>
+                                                <th class="py-2.5 px-3 font-semibold text-right text-rose-700">App Antes (+10%)</th>
+                                                <th class="py-2.5 pl-3 font-bold text-right text-brand-dark bg-brand-lime/15 rounded-t-lg">App Ajustada</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-slate-100 text-brand-ink">
+                                            <tr>
+                                                <td class="py-2.5 pr-3 font-medium">Precio de venta al público</td>
+                                                <td class="py-2.5 px-3 text-right">$ 14.000</td>
+                                                <td class="py-2.5 px-3 text-right">$ 15.400</td>
+                                                <td class="py-2.5 pl-3 text-right font-bold bg-brand-lime/10">$ 18.500</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 pr-3 text-slate-600">Comisión App + Retenciones (24%)</td>
+                                                <td class="py-2.5 px-3 text-right text-slate-400">$ 0</td>
+                                                <td class="py-2.5 px-3 text-right text-rose-600">- $ 3.696</td>
+                                                <td class="py-2.5 pl-3 text-right text-slate-600 bg-brand-lime/10">- $ 4.440</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 pr-3 text-slate-600">Packaging descartable delivery</td>
+                                                <td class="py-2.5 px-3 text-right text-slate-400">$ 0</td>
+                                                <td class="py-2.5 px-3 text-right text-rose-600">- $ 850</td>
+                                                <td class="py-2.5 pl-3 text-right text-slate-600 bg-brand-lime/10">- $ 850</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 pr-3 text-slate-600">Costo mercadería (Receta)</td>
+                                                <td class="py-2.5 px-3 text-right">- $ 5.200</td>
+                                                <td class="py-2.5 px-3 text-right">- $ 5.200</td>
+                                                <td class="py-2.5 pl-3 text-right bg-brand-lime/10">- $ 5.200</td>
+                                            </tr>
+                                            <tr class="bg-slate-50 font-bold">
+                                                <td class="py-3 pr-3 text-brand-ink">Margen Neto Real en Caja</td>
+                                                <td class="py-3 px-3 text-right text-brand-ink">$ 8.800 (63%)</td>
+                                                <td class="py-3 px-3 text-right text-rose-700">$ 5.654 (37%)</td>
+                                                <td class="py-3 pl-3 text-right text-brand-dark bg-brand-lime/25 rounded-b-lg">$ 8.010 (43%)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <!-- Indicadores resumen debajo de la tabla -->
+                                <div class="mt-5 pt-4 border-t border-slate-100 grid grid-cols-2 sm:grid-cols-3 gap-3">
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                                        <span class="block text-[11px] text-slate-500">Pérdida oculta previa</span>
+                                        <span class="font-heading font-extrabold text-sm sm:text-base text-rose-700">- $3.146 / pedido</span>
+                                    </div>
+                                    <div class="p-3 rounded-xl bg-slate-50 border border-slate-200/70">
+                                        <span class="block text-[11px] text-slate-500">Ajuste aplicado en App</span>
+                                        <span class="font-heading font-extrabold text-sm sm:text-base text-brand-ink">+ 32% s/ mostrador</span>
+                                    </div>
+                                    <div class="col-span-2 sm:col-span-1 p-3 rounded-xl bg-brand-dark/5 border border-brand-dark/20">
+                                        <span class="block text-[11px] text-brand-dark font-medium">Impacto mensual (450 ped.)</span>
+                                        <span class="font-heading font-extrabold text-sm sm:text-base text-brand-dark">+ $1.060.200 netos</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ==========================================
+                     CASO 2: COMERCIO MINORISTA / MULTICANAL
+                =========================================== -->
+                <div class="reveal bg-brand-slateBg rounded-3xl p-6 sm:p-10 border border-slate-200 shadow-executive">
+                    <div class="flex flex-wrap items-center justify-between gap-3 pb-6 mb-8 border-b border-slate-200">
+                        <div class="flex items-center gap-3">
+                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-lg bg-brand-lime text-brand-darker text-xs font-bold uppercase tracking-wider">
+                                <i data-lucide="store" class="w-3.5 h-3.5"></i>
+                                Caso 02 · Comercio
+                            </span>
+                            <span class="text-xs font-medium text-slate-500">Comercio Minorista con 2 Sucursales y Venta Online</span>
+                        </div>
+                        <a href="#" data-wa-message="Hola Claudio, tengo un comercio y me gustaría analizar la rentabilidad real por sucursal y canal online."
+                           class="wa-link inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-brand-dark hover:text-brand-darker transition-colors">
+                            <span>Quiero analizar mi comercio</span>
+                            <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+
+                    <h3 class="font-heading font-extrabold text-2xl sm:text-3xl text-brand-ink mb-8">
+                        «¿Qué margen me deja cada sucursal y cada canal online?»
+                    </h3>
+
+                    <div class="grid lg:grid-cols-12 gap-8 items-start">
+                        <!-- Narrativa en 3 pasos -->
+                        <div class="lg:col-span-5 space-y-5">
+                            <div class="bg-white rounded-xl p-5 border border-slate-200/90">
+                                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-rose-700 mb-1.5">
+                                    <i data-lucide="alert-circle" class="w-4 h-4"></i>
+                                    <span>1. El problema</span>
+                                </div>
+                                <p class="text-sm text-brand-body leading-relaxed">
+                                    El dueño miraba una única caja consolidada. Creía que su sucursal céntrica y la tienda online eran sus mejores negocios por volumen de facturación, mientras dudaba si mantener abierta la sucursal barrial.
+                                </p>
+                            </div>
+
+                            <div class="bg-white rounded-xl p-5 border border-slate-200/90">
+                                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-dark mb-1.5">
+                                    <i data-lucide="search" class="w-4 h-4"></i>
+                                    <span>2. Qué analizamos</span>
+                                </div>
+                                <p class="text-sm text-brand-body leading-relaxed">
+                                    Separamos ingresos, costo de reposición, alquileres, sueldos, comisiones de tarjetas/plataformas y costos de envío por cada unidad de negocio, además de identificar clientes frecuentes que habían dejado de comprar.
+                                </p>
+                            </div>
+
+                            <div class="bg-brand-dark text-white rounded-xl p-5">
+                                <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-brand-limeLight mb-1.5">
+                                    <i data-lucide="check-circle-2" class="w-4 h-4"></i>
+                                    <span>3. Decisión tomada</span>
+                                </div>
+                                <p class="text-sm text-slate-100 leading-relaxed">
+                                    Se descubrió que la sucursal barrial dejaba mayor utilidad neta que el canal online sin ajustar. Se corrigieron precios y mínimos de envío en la web, se renegoció el alquiler céntrico y se activó una campaña sobre <strong>180 clientes inactivos</strong>.
+                                </p>
+                            </div>
+                        </div>
+
+                        <!-- Mockup de Tablero Anonimizado (Comercio) -->
+                        <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm">
+                            <!-- Barra superior estilo ventana de reporte -->
+                            <div class="bg-slate-900 text-white px-5 py-3.5 flex items-center justify-between">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                                    <span class="ml-2 text-xs font-semibold tracking-wide text-slate-300">
+                                        Resultado por Unidad de Negocio · Datos Anonimizados
+                                    </span>
+                                </div>
+                                <span class="text-[11px] font-medium px-2 py-0.5 rounded bg-white/10 text-brand-limeLight">
+                                    Cierre Mensual Comparativo
+                                </span>
+                            </div>
+
+                            <div class="p-5 sm:p-6">
+                                <!-- Tabla comparativa -->
+                                <div class="overflow-x-auto">
+                                    <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                                        <thead>
+                                            <tr class="border-b border-slate-200 text-slate-500">
+                                                <th class="py-2.5 pr-3 font-semibold">Indicador Mensual</th>
+                                                <th class="py-2.5 px-3 font-semibold text-right">Suc. Centro</th>
+                                                <th class="py-2.5 px-3 font-bold text-right text-brand-dark bg-brand-lime/15 rounded-t-lg">Suc. Barrial</th>
+                                                <th class="py-2.5 pl-3 font-semibold text-right text-amber-700">Canal Online</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody class="divide-y divide-slate-100 text-brand-ink">
+                                            <tr>
+                                                <td class="py-2.5 pr-3 font-medium">Facturación Neta</td>
+                                                <td class="py-2.5 px-3 text-right">$ 18.500.000</td>
+                                                <td class="py-2.5 px-3 text-right font-semibold bg-brand-lime/10">$ 11.200.000</td>
+                                                <td class="py-2.5 pl-3 text-right">$ 9.400.000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 pr-3 text-slate-600">Costo de Mercadería</td>
+                                                <td class="py-2.5 px-3 text-right">- $ 10.730.000</td>
+                                                <td class="py-2.5 px-3 text-right bg-brand-lime/10">- $ 6.160.000</td>
+                                                <td class="py-2.5 pl-3 text-right">- $ 5.640.000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 pr-3 text-slate-600">Comisiones + Logística</td>
+                                                <td class="py-2.5 px-3 text-right">- $ 925.000</td>
+                                                <td class="py-2.5 px-3 text-right bg-brand-lime/10">- $ 448.000</td>
+                                                <td class="py-2.5 pl-3 text-right text-rose-600">- $ 2.162.000</td>
+                                            </tr>
+                                            <tr>
+                                                <td class="py-2.5 pr-3 text-slate-600">Alquiler y Estructura Fija</td>
+                                                <td class="py-2.5 px-3 text-right text-rose-600">- $ 5.400.000</td>
+                                                <td class="py-2.5 px-3 text-right bg-brand-lime/10">- $ 2.350.000</td>
+                                                <td class="py-2.5 pl-3 text-right">- $ 980.000</td>
+                                            </tr>
+                                            <tr class="bg-slate-50 font-bold">
+                                                <td class="py-3 pr-3 text-brand-ink">Resultado Neto Real</td>
+                                                <td class="py-3 px-3 text-right text-brand-ink">$ 1.445.000 (7,8%)</td>
+                                                <td class="py-3 px-3 text-right text-brand-dark bg-brand-lime/25 rounded-b-lg">$ 2.242.000 (20,0%)</td>
+                                                <td class="py-3 pl-3 text-right text-amber-700">$ 618.000 (6,5%)</td>
+                                            </tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <!-- Barras visuales simples de contribución neta -->
+                                <div class="mt-5 pt-4 border-t border-slate-100 space-y-2.5">
+                                    <div class="flex items-center justify-between text-xs">
+                                        <span class="font-semibold text-brand-ink">Participación en la ganancia neta total ($4.305.000)</span>
+                                        <span class="text-slate-500">Diagnóstico Números Claros</span>
+                                    </div>
+                                    <div class="w-full h-3 bg-slate-100 rounded-full overflow-hidden flex">
+                                        <div class="bg-brand-dark h-full" style="width: 33.5%" title="Sucursal Centro: 33.5%"></div>
+                                        <div class="bg-brand-lime h-full" style="width: 52.1%" title="Sucursal Barrial: 52.1%"></div>
+                                        <div class="bg-amber-400 h-full" style="width: 14.4%" title="Canal Online: 14.4%"></div>
+                                    </div>
+                                    <div class="flex flex-wrap items-center gap-4 text-[11px] text-slate-600">
+                                        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-brand-dark"></span>Suc. Centro (33,5%)</span>
+                                        <span class="inline-flex items-center gap-1.5 font-semibold text-brand-ink"><span class="w-2.5 h-2.5 rounded-sm bg-brand-lime"></span>Suc. Barrial (52,1%)</span>
+                                        <span class="inline-flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-sm bg-amber-400"></span>Canal Online (14,4%)</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         5. SECCIÓN: CÓMO TRABAJAMOS (3 PASOS CLAROS)
+    =========================================== -->
+    <section id="metodologia" class="py-20 lg:py-28 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="max-w-3xl mx-auto text-center mb-16 reveal">
+                <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-dark mb-3">
+                    Metodología de Trabajo
+                </span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-brand-ink leading-tight mb-4">
+                    Un proceso claro, confidencial y orientado a resultados
+                </h2>
+                <p class="text-base sm:text-lg text-brand-body">
+                    Trabajamos sin burocracia innecesaria, integrándonos a la dinámica real de tu empresa para obtener mejoras concretas en el corto plazo.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                
+                <!-- Paso 01 -->
+                <div class="reveal relative p-8 rounded-2xl bg-brand-slateBg border border-slate-200">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-brand-dark text-white font-heading font-extrabold text-sm flex items-center justify-center">
+                            01
+                        </span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Primer Contacto</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brand-ink mb-3">
+                        Reunión Inicial de Diagnóstico
+                    </h3>
+                    <p class="text-sm sm:text-base text-brand-body leading-relaxed">
+                        Conversamos por WhatsApp, videollamada o presencialmente en Ushuaia para conocer la estructura y situación actual de tu empresa.
+                    </p>
+                </div>
+
+                <!-- Paso 02 -->
+                <div class="reveal relative p-8 rounded-2xl bg-brand-slateBg border border-slate-200" style="transition-delay: 100ms;">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-brand-lime text-brand-darker font-heading font-extrabold text-sm flex items-center justify-center">
+                            02
+                        </span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Evaluación</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brand-ink mb-3">
+                        Análisis de Números y Cartera
+                    </h3>
+                    <p class="text-sm sm:text-base text-brand-body leading-relaxed">
+                        Revisamos márgenes, costos, comisiones y base de clientes para identificar con exactitud dónde están las oportunidades inmediatas de mejora.
+                    </p>
+                </div>
+
+                <!-- Paso 03 -->
+                <div class="reveal relative p-8 rounded-2xl bg-brand-slateBg border border-slate-200" style="transition-delay: 200ms;">
+                    <div class="flex items-center gap-3 mb-5">
+                        <span class="w-10 h-10 rounded-xl bg-brand-dark text-white font-heading font-extrabold text-sm flex items-center justify-center">
+                            03
+                        </span>
+                        <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Ejecución</span>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-brand-ink mb-3">
+                        Plan de Acción y Acompañamiento
+                    </h3>
+                    <p class="text-sm sm:text-base text-brand-body leading-relaxed">
+                        Implementamos ajustes concretos en precios, procesos y seguimiento comercial con foco en resultados medibles en tu rentabilidad.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         5.5 BLOQUE: QUIÉN ESTÁ DETRÁS DE NÚMEROS CLAROS
+    =========================================== -->
+    <section id="sobre-mi" class="py-20 lg:py-24 bg-brand-slateBg border-t border-slate-200/80">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="reveal bg-white rounded-3xl p-8 sm:p-12 border border-slate-200 shadow-executive">
+                <div class="grid md:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    
+                    <!-- Fotografía de Claudio Godoy con marco ejecutivo -->
+                    <div class="md:col-span-5">
+                        <div class="relative max-w-xs mx-auto md:max-w-none">
+                            <div class="aspect-square rounded-2xl overflow-hidden border-2 border-slate-200 bg-slate-100 shadow-sm">
+                                <img src="./assets/claudio-godoy.jpeg" 
+                                     alt="Claudio Godoy - Licenciado en Administración de Empresas - Números Claros"
+                                     onerror="this.onerror=null; this.src='https://placehold.co/600x600/0D5C26/FFFFFF?text=Claudio+Godoy';"
+                                     class="w-full h-full object-cover object-center">
+                            </div>
+                            <!-- Credencial flotante discreta -->
+                            <div class="mt-3 sm:mt-0 sm:absolute sm:-bottom-4 sm:left-4 sm:right-4 bg-brand-dark text-white px-4 py-2.5 rounded-xl shadow-md flex items-center justify-between">
+                                <div>
+                                    <p class="font-heading font-bold text-sm leading-tight">Claudio Godoy</p>
+                                    <p class="text-[11px] text-brand-limeLight">Lic. en Administración de Empresas</p>
+                                </div>
+                                <span class="text-xs font-bold bg-white/10 px-2.5 py-1 rounded-md">
+                                    +30 años exp.
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Texto de presentación y credenciales -->
+                    <div class="md:col-span-7 md:pt-0 pt-2">
+                        <span class="inline-block text-xs font-bold uppercase tracking-widest text-brand-dark mb-3">
+                            Quién está detrás de Números Claros
+                        </span>
+                        
+                        <h2 class="font-heading font-extrabold text-2xl sm:text-3xl text-brand-ink leading-tight mb-5">
+                            Experiencia real en administración y finanzas aplicada a tu negocio
+                        </h2>
+
+                        <p class="text-base sm:text-lg text-brand-body leading-relaxed mb-6">
+                            Soy <strong>Claudio Godoy</strong>, Licenciado en Administración de Empresas, con más de 30 años de experiencia en administración y finanzas. Desde Ushuaia, ayudo a comercios y pymes a ordenar sus números y tomar decisiones sobre costos, precios y rentabilidad.
+                        </p>
+
+                        <div class="grid sm:grid-cols-2 gap-3 mb-7 pt-5 border-t border-slate-100">
+                            <div class="flex items-center gap-2.5 text-sm text-brand-ink">
+                                <i data-lucide="award" class="w-4 h-4 text-brand-dark flex-shrink-0"></i>
+                                <span>+30 años en gestión y finanzas</span>
+                            </div>
+                            <div class="flex items-center gap-2.5 text-sm text-brand-ink">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-brand-dark flex-shrink-0"></i>
+                                <span>Base en Ushuaia · Alcance nacional</span>
+                            </div>
+                        </div>
+
+                        <div class="flex flex-wrap items-center gap-3">
+                            <a href="#" data-wa-message="Hola Claudio, vi tu perfil en Números Claros y me gustaría conversar sobre mi negocio."
+                               class="wa-link inline-flex items-center gap-2.5 bg-brand-dark hover:bg-brand-darker text-white font-heading font-bold text-sm px-5 py-3 rounded-xl transition-all shadow-sm">
+                                <svg class="w-4 h-4 fill-current text-brand-limeLight" viewBox="0 0 24 24">
+                                    <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                                </svg>
+                                <span>Escribirle a Claudio por WhatsApp</span>
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/claudio-javier-godoy-3a4b4820/" 
+                               target="_blank" rel="noopener noreferrer"
+                               class="inline-flex items-center gap-2 bg-slate-100 hover:bg-slate-200/80 text-slate-700 font-semibold text-sm px-4 py-3 rounded-xl transition-colors">
+                                <svg class="w-4 h-4 fill-current text-[#0A66C2]" viewBox="0 0 24 24">
+                                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                                </svg>
+                                <span>Ver perfil en LinkedIn</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==========================================
+         6. SECCIÓN DE CIERRE Y CONTACTO DIRECTO (FOCO WHATSAPP)
+    =========================================== -->
+    <section id="contacto" class="py-16 lg:py-24 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="reveal bg-brand-dark rounded-3xl p-8 sm:p-12 lg:p-14 text-white shadow-executive relative overflow-hidden">
+                <!-- Detalle geométrico sutil -->
+                <div class="absolute top-0 right-0 w-72 h-72 bg-brand-lime/10 rounded-full -translate-y-1/2 translate-x-1/3 pointer-events-none"></div>
+
+                <div class="relative z-10 grid lg:grid-cols-12 gap-10 items-center">
+                    
+                    <!-- Columna Izquierda: Mensaje de cierre -->
+                    <div class="lg:col-span-6">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-white/10 text-brand-limeLight text-xs font-semibold uppercase tracking-wider mb-5">
+                            <i data-lucide="target" class="w-4 h-4"></i>
+                            <span>Contacto Directo</span>
+                        </div>
+
+                        <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-white leading-tight mb-4">
+                            Conocé tus números.<br>
+                            <span class="text-brand-limeLight">Potenciá tu negocio.</span>
+                        </h2>
+
+                        <p class="text-slate-200 text-base leading-relaxed mb-6">
+                            Seleccioná el tema principal que te gustaría conversar y escribinos directamente por WhatsApp. Te responderemos a la brevedad para coordinar una charla confidencial.
+                        </p>
+
+                        <div class="space-y-2.5 text-sm text-slate-200">
+                            <div class="flex items-center gap-2.5">
+                                <i data-lucide="map-pin" class="w-4 h-4 text-brand-limeLight flex-shrink-0"></i>
+                                <span><strong>Ushuaia, Tierra del Fuego</strong> · Atención presencial</span>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <i data-lucide="globe" class="w-4 h-4 text-brand-limeLight flex-shrink-0"></i>
+                                <span><strong>Toda Argentina</strong> · Consultoría en modalidad online</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Selector rápido de tema + Botón WhatsApp -->
+                    <div class="lg:col-span-6 bg-brand-darker/60 border border-white/15 rounded-2xl p-6 sm:p-7">
+                        <label class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-3">
+                            ¿Qué tema te interesa priorizar? (Opcional)
+                        </label>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 mb-6" id="topicSelector">
+                            <button type="button" data-topic="Rentabilidad y precios"
+                                    class="topic-pill selected text-left text-xs sm:text-sm px-3.5 py-3 rounded-xl border border-white/20 text-white hover:border-brand-lime">
+                                Rentabilidad y precios
+                            </button>
+                            <button type="button" data-topic="Recuperar clientes inactivos"
+                                    class="topic-pill text-left text-xs sm:text-sm px-3.5 py-3 rounded-xl border border-white/20 text-white hover:border-brand-lime">
+                                Recuperar clientes
+                            </button>
+                            <button type="button" data-topic="Ordenar finanzas y flujo de caja"
+                                    class="topic-pill text-left text-xs sm:text-sm px-3.5 py-3 rounded-xl border border-white/20 text-white hover:border-brand-lime">
+                                Ordenar finanzas
+                            </button>
+                            <button type="button" data-topic="Diagnóstico integral de gestión"
+                                    class="topic-pill text-left text-xs sm:text-sm px-3.5 py-3 rounded-xl border border-white/20 text-white hover:border-brand-lime">
+                                Diagnóstico integral
+                            </button>
+                        </div>
+
+                        <a id="ctaWhatsappMainBtn"
+                           href="#"
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full inline-flex items-center justify-center gap-3 bg-brand-lime hover:bg-brand-limeLight text-brand-darker font-heading font-extrabold text-base px-6 py-4 rounded-xl shadow-md transition-all">
+                            <svg class="w-5 h-5 fill-current flex-shrink-0" viewBox="0 0 24 24">
+                                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+                            </svg>
+                            <span>Iniciar conversación por WhatsApp</span>
+                        </a>
+                        <p class="text-xs text-slate-300 text-center mt-3">
+                            Respuesta directa · Sin compromiso inicial
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ==========================================
+         7. FOOTER SOBRIO
+    =========================================== -->
+    <footer class="bg-brand-slateBg border-t border-slate-200 py-12">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+                
+                <!-- Logo SVG Footer -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 flex-shrink-0">
+                        <svg viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+                            <path d="M98 62C88 82 62 92 38 86C16 80 6 60 14 40C22 20 48 10 74 16C84 18 92 23 98 29" stroke="#0D5C26" stroke-width="8" stroke-linecap="round"/>
+                            <rect x="34" y="54" width="12" height="22" rx="2" fill="#78C234"/>
+                            <rect x="52" y="42" width="12" height="34" rx="2" fill="#0D5C26"/>
+                            <rect x="70" y="28" width="12" height="48" rx="2" fill="#0F172A"/>
+                            <path d="M26 76C48 74 72 62 96 42" stroke="#0D5C26" stroke-width="6" stroke-linecap="round"/>
+                            <path d="M84 40L99 39L96 54" fill="#0D5C26"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-lg tracking-tight leading-none text-brand-ink">
+                            NUMEROS <span class="text-brand-dark">CLAROS</span>
+                        </span>
+                        <span class="text-[10px] font-semibold tracking-[0.18em] text-slate-500 uppercase mt-1">
+                            Consultoría de Gestión
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Enlace directo WhatsApp en Footer -->
+                <div class="text-center">
+                    <a href="#" data-wa-message="Hola Números Claros, quisiera hacer una consulta sobre mi negocio."
+                       class="wa-link inline-flex items-center gap-2 text-sm font-semibold text-brand-dark hover:text-brand-darker transition-colors">
+                        <span>Consultanos directamente por WhatsApp</span>
+                        <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                    </a>
+                </div>
+
+                <!-- Ubicación y Copyright -->
+                <div class="text-center md:text-right text-xs text-slate-500">
+                    <p class="font-semibold text-brand-ink">Ushuaia, Tierra del Fuego, Argentina</p>
+                    <p class="mt-1">© <span id="year"></span> Números Claros. Todos los derechos reservados.</p>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==========================================
+         8. BOTÓN FLOTANTE DISCRETO Y ELEGANTE DE WHATSAPP
+    =========================================== -->
+    <a href="#" data-wa-message="Hola Números Claros, me gustaría realizar una consulta por WhatsApp."
+       aria-label="Contactar por WhatsApp"
+       class="wa-link fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#20bd5a] text-white rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all hover:-translate-y-0.5">
+        <svg class="w-7 h-7 fill-current" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+        </svg>
+    </a>
+
+    <script src="./assets/script.js"></script>
+
+</body>
+</html>

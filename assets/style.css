@@ -1,0 +1,63 @@
+body {
+            color: #334155;
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #0F172A;
+        }
+
+        /* Barra superior discreta de progreso de lectura */
+        #scrollProgress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #0D5C26 0%, #78C234 100%);
+            width: 0%;
+            z-index: 9999;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Animación de aparición suave y profesional al hacer scroll */
+        .reveal {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.65s cubic-bezier(0.16, 1, 0.3, 1),
+                        transform 0.65s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Subrayado sutil inspirado en el flyer */
+        .accent-underline {
+            position: relative;
+            display: inline-block;
+            z-index: 1;
+        }
+        .accent-underline::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 2px;
+            width: 100%;
+            height: 6px;
+            background-color: rgba(120, 194, 52, 0.35);
+            border-radius: 4px;
+            z-index: -1;
+        }
+
+        /* Selección de tema en el formulario rápido de WhatsApp */
+        .topic-pill {
+            transition: all 0.2s ease;
+        }
+        .topic-pill.selected {
+            background-color: #78C234;
+            color: #09421B;
+            border-color: #78C234;
+            font-weight: 700;
+        }
