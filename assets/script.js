@@ -1,8 +1,8 @@
-       // =========================================================================
+        // =========================================================================
         // CONFIGURACIÓN PRINCIPAL: Reemplazá este número por tu WhatsApp real
         // Formato internacional sin "+" ni espacios (Ej: 549 + 2901 + número)
         // =========================================================================
-        const WHATSAPP_NUMBER = "5491161763319";
+        const WHATSAPP_NUMBER = "5492901000000";
 
         document.addEventListener('DOMContentLoaded', () => {
             // Inicializar íconos Lucide
